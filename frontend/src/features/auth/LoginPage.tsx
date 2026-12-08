@@ -88,7 +88,11 @@ export function LoginPage() {
             <label className="auth-label">
               Correo electrónico
               <input
+                id="email"
+                name="email"
                 type="email"
+                autoComplete="username"
+                spellCheck={false}
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 required
@@ -98,7 +102,10 @@ export function LoginPage() {
             <label className="auth-label">
               Contraseña
               <input
+                id="current-password"
+                name="password"
                 type="password"
+                autoComplete="current-password"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 required

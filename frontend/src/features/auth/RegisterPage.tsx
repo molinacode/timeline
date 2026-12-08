@@ -42,7 +42,10 @@ export function RegisterPage() {
           <label className="auth-label">
             Nombre
             <input
+              id="full-name"
+              name="full-name"
               type="text"
+              autoComplete="name"
               value={name}
               onChange={(e) => setName(e.target.value)}
               required
@@ -52,7 +55,11 @@ export function RegisterPage() {
         <label className="auth-label">
           Correo electrónico
           <input
+            id="email"
+            name="email"
             type="email"
+            autoComplete="username"
+            spellCheck={false}
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             required
@@ -62,7 +69,10 @@ export function RegisterPage() {
         <label className="auth-label">
           Contraseña
           <input
+            id="new-password"
+            name="new-password"
             type="password"
+            autoComplete="new-password"
             value={password}
             onChange={(e) => setPassword(e.target.value)}
             required

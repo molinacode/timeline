@@ -1842,13 +1842,20 @@ button {
   overflow-y: hidden;
   padding-bottom: var(--space-xs);
   -webkit-overflow-scrolling: touch;
+  scrollbar-color: var(--border) transparent;
+  scrollbar-width: thin;
 }
-.app-categories-carousel::-webkit-scrollbar {
-  height: 6px;
-}
-.app-categories-carousel::-webkit-scrollbar-thumb {
-  background: var(--border);
-  border-radius: 3px;
+@supports not (scrollbar-color: auto) {
+  .app-categories-carousel {
+    scrollbar-width: auto;
+  }
+  .app-categories-carousel::-webkit-scrollbar {
+    height: 6px;
+  }
+  .app-categories-carousel::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 3px;
+  }
 }
 .app-categories-chips {
   display: flex;
